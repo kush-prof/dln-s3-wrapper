@@ -25,7 +25,8 @@
     "build-ts": "tsc",
     "docs": "typedoc --out docs lib --theme minimal --hideGenerator",
     "prepare": "npm run build && npm run docs",
-    "test": "echo \\\"Error: no tests specified\\\" && exit 1"
+    "test": "echo \\\"Error: no tests specified\\\" && exit 1",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "async": "^3.1.1",
